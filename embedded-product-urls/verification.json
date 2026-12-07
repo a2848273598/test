@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "txt_files": 7944,
+  "total_txt_bytes": 1570808391,
+  "largest_txt_bytes": 199999,
+  "byte_limit_exclusive": 200000,
+  "records_by_dataset": {
+    "使用说明": 17,
+    "渠道采集": 212,
+    "产品URL": 1104799,
+    "关联URL": 294892,
+    "多渠道证据": 1998,
+    "请求证据": 3371,
+    "失败与待补采": 791,
+    "核对异常": 0
+  },
+  "related_url_entries": 9976932,
+  "source_snapshot_beijing": "2026-12-07T14:00:29+08:00",
+  "checks": [
+    "all source columns and cell values preserved",
+    "all TXT shards under 200000 bytes",
+    "TXT readback",
+    "per-dataset record counts and content SHA256 match verified CSV/XLSX"
+  ],
+  "source_digests": {
+    "使用说明": "36aee95540c64152c09f1d551d5b9f6d695e318d48ab5a2df61179b0719e8339",
+    "渠道采集": "2530f8d76ce156e20219d4e0682458de683deaa556f0c8fcee736cf78b31dc9b",
+    "产品URL": "e434074177aba93622de5fe0c323b334830ef02e553aabe2a5e7476d3f9ee36e",
+    "关联URL": "e642b4e405c290543a613a7de3cc0be926993cb8a7f6e2ad2e8f0102ba6489f3",
+    "多渠道证据": "c5efbd80816d7d54b6ac3c3770da94669c2ef33cd868dc3853d0f12600309ded",
+    "请求证据": "aa3445e82dac2e9728870f32b935b2bd19e05488da51134479069902cba74dff",
+    "失败与待补采": "c3f1da59561bde1a8cff082dbab78e46c9b3d2b5b949ad0b2bdf8e0806d98e9c",
+    "核对异常": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

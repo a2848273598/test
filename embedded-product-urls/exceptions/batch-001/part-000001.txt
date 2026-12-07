@@ -1,0 +1,2 @@
+# 核对异常 | UTF-8 | TAB-separated fields; escaped \n \r \t \\ remain inside each record
+渠道	URL	入口	原因

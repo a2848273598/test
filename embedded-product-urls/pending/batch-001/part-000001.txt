@@ -1,0 +1,793 @@
+# 失败与待补采 | UTF-8 | TAB-separated fields; escaped \n \r \t \\ remain inside each record
+渠道	入口URL	HTTP状态	原因	渠道状态
+Advantech	https://www.advantech.com/en/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/es-ar/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/es-cl/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/es-co/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/es-es/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/es-mx/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/es-pe/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/hi-in/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/id-id/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/ja-jp/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/ko-kr/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/ms-my/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/pt-br/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/th-th/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/tr-tr/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/vi-vn/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com/zh-tw/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Advantech	https://www.advantech.com.cn/zh-cn/sitemap/index	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Ai-Thinker	https://www.ai-thinker.com/sitemap.xml	200	Opening and ending tag mismatch: link line 12 and head, line 68, column 8 (<string>, line 68)	Partial: Sitemap errors or no product URLs; see failures
+ANAVI	https://anavi.technology/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+B&R Automation	https://www.br-automation.com/de/sitemap.xml?page=57&sitemap=product&cHash=5072060955d952934a8f68fca97e6ea6		HTTPSConnectionPool(host='www.br-automation.com', port=443): Read timed out. (read timeout=35)	Partial: Sitemap errors or no product URLs; see failures
+Botland	https://botland.com.pl/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Bouffalo Lab	https://www.bouffalolab.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+CompuLab	https://www.compulab.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Crowd Supply	https://www.crowdsupply.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+CubePilot	https://www.cubepilot.org/sitemap.xml	200	StartTag: invalid element name, line 1, column 2 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Digilent	https://digilent.com/reference/doku.php?do=sitemap	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Digilent	https://digilent.com/blog/wp-sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Digilent	https://forum.digilent.com/sitemap.php	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+EmonPi	https://docs.openenergymonitor.org/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Experimental Pi	/sitemap.xml		invalid URL	Partial: Sitemap errors or no product URLs; see failures
+Field Ready	https://field-ready-projects.openknowhow.org/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Freetronics	https://www.superhouse.tv/image-sitemap-1.xml	200	PCDATA invalid Char value 16, line 1809, column 72 (<string>, line 1809)	Partial: Sitemap errors or no product URLs; see failures
+GitHub	https://api.github.com/sitemap.xml	403		Public index investigated; targeted repository/catalog collection required
+Hackster.io	https://www.hackster.io/sitemap.xml		robots.txt disallow	Partial: Sitemap errors or no product URLs; see failures
+HMS Networks	https://www.hms-networks.com/sitemap/sitemap.gz		robots.txt disallow	Partial: Sitemap errors or no product URLs; see failures
+ICP DAS	https://www.icpdas.com/sitemap.xml.gz	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+ifm	https://www.ifm.com/be/nl/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/bg/bg/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/br/pt/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ca/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ca/fr/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ch/de/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ch/fr/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ch/it/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/cl/es/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/cz/cs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/de/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/de/de/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/dk/da/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ee/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/es/es/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/fi/fi/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/fr/fr/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/gb/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/gr/el/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/hk/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/hk/zh/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/hu/hu/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/hr/hr/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/id/in/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ie/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/il/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/in/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/it/it/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/jp/ja/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/kr/ko/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/lt/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/lv/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ma/fr/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/mx/es/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/my/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/na/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/nl/nl/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/no/no/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/nz/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/pl/pl/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/pt/pt/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ro/ro/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/se/sv/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/sg/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/si/sl/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/sk/cs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/tr/tr/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/tw/zh/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ua/uk/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/us/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/vn/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/za/en/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ae/en/sitemap.xml	403	HTTP error	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/ar/es/sitemap.xml	403	HTTP error	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/at/de/sitemap.xml	403	HTTP error	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/au/en/sitemap.xml	403	HTTP error	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+ifm	https://www.ifm.com/be/fr/sitemap.xml	403	HTTP error	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Kitronik	https://kitronik.co.uk/sitemap_index.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+MakerHero	https://www.makerhero.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+MCHobby	https://shop.mchobby.be/sitemap.xml		HTTPSConnectionPool(host='shop.mchobby.be', port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)')))	Partial: Sitemap errors or no product URLs; see failures
+Microchip	https://www.microchip.com/sitemap-index.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+MicroPython Store	https://store.micropython.org/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+MIKROE	https://www.mikroe.com/1_en_0_sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Neurophotometrics	https://neurophotometrics.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Nordic Semiconductor	https://www.nordicsemi.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Nuvoton	https://www.nuvoton.com/sitemap.xml		robots.txt disallow	Partial: Sitemap errors or no product URLs; see failures
+NXP	https://www.nxp.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Octavo Systems	https://octavosystems.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Olimex EU	https://www.olimex.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Onion	https://onion.io/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+OpenEnergyMonitor	https://shop.openenergymonitor.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+OpenEnergyMonitor Store	https://shop.openenergymonitor.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+OpenHacks Japan	/sitemap.xml		invalid URL	Partial: Sitemap errors or no product URLs; see failures
+OpenInverter	https://openinverter.org/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+OpenTrons Store	https://shop.opentrons.com/sitemap.xml		robots.txt disallow	Partial: Sitemap errors or no product URLs; see failures
+Orange Pi	http://www.orangepi.org/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+OSH Park	https://oshpark.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+OSHWA API	https://certificationapi.oshwa.org/api/projects	401	Access token required	Blocked: API HTTP 401 requires a token; equivalent public list collected under OSHWA
+Pi Supply	https://uk.pi-supply.com/sitemap.xml		robots.txt disallow	Partial: Sitemap errors or no product URLs; see failures
+Pico Technology	https://www.picotech.com/library/sitemap_index.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+PINE64 EU	https://pine64eu.com/sitemap.rss	200	HTTP 200 response is not a Sitemap XML	Partial: Sitemap errors or no product URLs; see failures
+PiShop South Africa	https://www.pishop.co.za/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Public Lab	https://store.publiclab.org/sitemap.xml		('Connection aborted.', ConnectionAbortedError(10053, '你的主机中的软件中止了一个已建立的连接。', None, 10053, None))	Partial: Sitemap errors or no product URLs; see failures
+Raspberry Pi	https://www.raspberrypi.com/sitemap_index.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Realtek Ameba	https://www.amebaiot.com/sitemap.xml	500	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Renesas	https://www.renesas.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+RepRap	https://reprap.org/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Revolution Pi	https://revolutionpi.com/forum/sitemap/forum-sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Revolution Pi	https://revolutionpi.com/docu_static/sitemap.txt	200	Start tag expected, '<' not found, line 1, column 1 (<string>, line 1)	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+RoboCore	https://www.robocore.net/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Robotis	https://www.robotis.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+RobotShop	https://www.robotshop.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Robu India	https://robu.in/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Schneider Electric	https://www.se.com/ae/en/product-subcategory/google-subcategory-sitemapindex-AE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ae/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/africa/fr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/africa/fr/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/africa/fr/product/google-product-sitemapindex-XF-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/africa/fr/product-category/google-category-sitemapindex-XF-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/africa/fr/product-range/google-range-sitemapindex-XF-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/africa/fr/product-subcategory/google-subcategory-sitemapindex-XF-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/africa/fr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ar/es/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ar/es/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ar/es/product/google-product-sitemapindex-AR-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ar/es/product-category/google-category-sitemapindex-AR-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ar/es/product-range/google-range-sitemapindex-AR-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ar/es/product-subcategory/google-subcategory-sitemapindex-AR-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ar/es/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/at/de/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/at/de/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/at/de/product/google-product-sitemapindex-AT-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/at/de/product-category/google-category-sitemapindex-AT-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/at/de/product-range/google-range-sitemapindex-AT-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/at/de/product-subcategory/google-subcategory-sitemapindex-AT-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/at/de/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/au/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/au/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/au/en/product/google-product-sitemapindex-AU-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/au/en/product-category/google-category-sitemapindex-AU-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/au/en/product-range/google-range-sitemapindex-AU-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/au/en/product-subcategory/google-subcategory-sitemapindex-AU-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/au/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/fr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/fr/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/fr/product/google-product-sitemapindex-BE-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/fr/product-category/google-category-sitemapindex-BE-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/fr/product-range/google-range-sitemapindex-BE-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/fr/product-subcategory/google-subcategory-sitemapindex-BE-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/fr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/nl/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/nl/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/nl/product/google-product-sitemapindex-BE-nl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/nl/product-category/google-category-sitemapindex-BE-nl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/nl/product-range/google-range-sitemapindex-BE-nl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/nl/product-subcategory/google-subcategory-sitemapindex-BE-nl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/nl/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/bg/bg/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/bg/bg/product/google-product-sitemapindex-BG-bg.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/bg/bg/product-category/google-category-sitemapindex-BG-bg.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/bg/bg/product-range/google-range-sitemapindex-BG-bg.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/bg/bg/product-subcategory/google-subcategory-sitemapindex-BG-bg.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/bg/bg/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/bg/bg/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/br/pt/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/br/pt/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/br/pt/product/google-product-sitemapindex-BR-pt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/br/pt/product-category/google-category-sitemapindex-BR-pt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/br/pt/product-range/google-range-sitemapindex-BR-pt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/br/pt/product-subcategory/google-subcategory-sitemapindex-BR-pt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/br/pt/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/product/google-product-sitemapindex-CA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/product-category/google-category-sitemapindex-CA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/product-range/google-range-sitemapindex-CA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/product-subcategory/google-subcategory-sitemapindex-CA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/home/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/product/google-product-sitemapindex-CA-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/product-category/google-category-sitemapindex-CA-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/product-range/google-range-sitemapindex-CA-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/product-subcategory/google-subcategory-sitemapindex-CA-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/home/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/de/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/de/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/de/product/google-product-sitemapindex-CH-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/de/product-category/google-category-sitemapindex-CH-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/de/product-range/google-range-sitemapindex-CH-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/de/product-subcategory/google-subcategory-sitemapindex-CH-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/de/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/fr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/fr/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/fr/product/google-product-sitemapindex-CH-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/fr/product-category/google-category-sitemapindex-CH-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/fr/product-range/google-range-sitemapindex-CH-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/fr/product-subcategory/google-subcategory-sitemapindex-CH-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ch/fr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cl/es/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cl/es/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cl/es/product/google-product-sitemapindex-CL-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cl/es/product-category/google-category-sitemapindex-CL-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cl/es/product-range/google-range-sitemapindex-CL-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cl/es/product-subcategory/google-subcategory-sitemapindex-CL-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cl/es/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/co/es/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/co/es/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/co/es/product/google-product-sitemapindex-CO-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/co/es/product-category/google-category-sitemapindex-CO-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/co/es/product-range/google-range-sitemapindex-CO-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/co/es/product-subcategory/google-subcategory-sitemapindex-CO-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/co/es/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cr/es/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cr/es/product/google-product-sitemapindex-CR-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cr/es/product-category/google-category-sitemapindex-CR-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cr/es/product-range/google-range-sitemapindex-CR-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cr/es/product-subcategory/google-subcategory-sitemapindex-CR-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cr/es/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cz/cs/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cz/cs/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cz/cs/product/google-product-sitemapindex-CZ-cs.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cz/cs/product-category/google-category-sitemapindex-CZ-cs.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cz/cs/product-range/google-range-sitemapindex-CZ-cs.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cz/cs/product-subcategory/google-subcategory-sitemapindex-CZ-cs.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/cz/cs/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/de/de/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/de/de/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/de/de/product/google-product-sitemapindex-DE-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/de/de/product-category/google-category-sitemapindex-DE-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/de/de/product-range/google-range-sitemapindex-DE-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/de/de/product-subcategory/google-subcategory-sitemapindex-DE-de.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/de/de/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dk/da/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dk/da/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dk/da/product/google-product-sitemapindex-DK-da.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dk/da/product-category/google-category-sitemapindex-DK-da.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dk/da/product-range/google-range-sitemapindex-DK-da.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dk/da/product-subcategory/google-subcategory-sitemapindex-DK-da.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dk/da/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dz/fr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dz/fr/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dz/fr/product/google-product-sitemapindex-DZ-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dz/fr/product-category/google-category-sitemapindex-DZ-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dz/fr/product-range/google-range-sitemapindex-DZ-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dz/fr/product-subcategory/google-subcategory-sitemapindex-DZ-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dz/fr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ee/et/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ee/et/product/google-product-sitemapindex-EE-et.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ee/et/product-category/google-category-sitemapindex-EE-et.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ee/et/product-range/google-range-sitemapindex-EE-et.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ee/et/product-subcategory/google-subcategory-sitemapindex-EE-et.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ee/et/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/ar/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/ar/product/google-product-sitemapindex-EG-ar.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/ar/product-category/google-category-sitemapindex-EG-ar.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/ar/product-range/google-range-sitemapindex-EG-ar.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/ar/product-subcategory/google-subcategory-sitemapindex-EG-ar.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/ar/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/en/product/google-product-sitemapindex-EG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/en/product-category/google-category-sitemapindex-EG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/en/product-range/google-range-sitemapindex-EG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/en/product-subcategory/google-subcategory-sitemapindex-EG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/es/es/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/es/es/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/es/es/product/google-product-sitemapindex-ES-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/es/es/product-category/google-category-sitemapindex-ES-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/es/es/product-range/google-range-sitemapindex-ES-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/es/es/product-subcategory/google-subcategory-sitemapindex-ES-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/es/es/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fi/fi/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fi/fi/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fi/fi/product/google-product-sitemapindex-FI-fi.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fi/fi/product-category/google-category-sitemapindex-FI-fi.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fi/fi/product-range/google-range-sitemapindex-FI-fi.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fi/fi/product-subcategory/google-subcategory-sitemapindex-FI-fi.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fi/fi/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fr/fr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fr/fr/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fr/fr/product/google-product-sitemapindex-FR-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fr/fr/product-category/google-category-sitemapindex-FR-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fr/fr/product-range/google-range-sitemapindex-FR-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fr/fr/product-subcategory/google-subcategory-sitemapindex-FR-fr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fr/fr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/gr/el/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/gr/el/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/gr/el/product/google-product-sitemapindex-GR-el.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/gr/el/product-category/google-category-sitemapindex-GR-el.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/gr/el/product-range/google-range-sitemapindex-GR-el.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/gr/el/product-subcategory/google-subcategory-sitemapindex-GR-el.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/gr/el/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hk/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hk/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hk/en/product/google-product-sitemapindex-HK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hk/en/product-category/google-category-sitemapindex-HK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hk/en/product-range/google-range-sitemapindex-HK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hk/en/product-subcategory/google-subcategory-sitemapindex-HK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hk/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hr/hr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hr/hr/product/google-product-sitemapindex-HR-hr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hr/hr/product-category/google-category-sitemapindex-HR-hr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hr/hr/product-range/google-range-sitemapindex-HR-hr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hr/hr/product-subcategory/google-subcategory-sitemapindex-HR-hr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hr/hr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hu/hu/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hu/hu/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hu/hu/product/google-product-sitemapindex-HU-hu.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hu/hu/product-category/google-category-sitemapindex-HU-hu.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hu/hu/product-range/google-range-sitemapindex-HU-hu.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hu/hu/product-subcategory/google-subcategory-sitemapindex-HU-hu.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/hu/hu/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/en/product/google-product-sitemapindex-ID-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/en/product-category/google-category-sitemapindex-ID-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/en/product-range/google-range-sitemapindex-ID-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/en/product-subcategory/google-subcategory-sitemapindex-ID-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/id/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/id/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/id/product/google-product-sitemapindex-ID-id.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/id/product-category/google-category-sitemapindex-ID-id.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/id/product-range/google-range-sitemapindex-ID-id.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/id/product-subcategory/google-subcategory-sitemapindex-ID-id.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/id/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ie/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ie/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ie/en/product/google-product-sitemapindex-IE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ie/en/product-category/google-category-sitemapindex-IE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ie/en/product-range/google-range-sitemapindex-IE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ie/en/product-subcategory/google-subcategory-sitemapindex-IE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ie/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/il/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/il/en/product/google-product-sitemapindex-IL-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/il/en/product-category/google-category-sitemapindex-IL-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/il/en/product-range/google-range-sitemapindex-IL-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/il/en/product-subcategory/google-subcategory-sitemapindex-IL-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/il/he/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/il/he/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/in/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/in/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/in/en/product/google-product-sitemapindex-IN-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/in/en/product-category/google-category-sitemapindex-IN-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/in/en/product-range/google-range-sitemapindex-IN-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/in/en/product-subcategory/google-subcategory-sitemapindex-IN-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/in/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/it/it/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/it/it/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/it/it/product/google-product-sitemapindex-IT-it.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/it/it/product-category/google-category-sitemapindex-IT-it.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/it/it/product-range/google-range-sitemapindex-IT-it.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/it/it/product-subcategory/google-subcategory-sitemapindex-IT-it.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/it/it/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/jp/ja/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/jp/ja/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/jp/ja/product/google-product-sitemapindex-JP-ja.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/jp/ja/product-category/google-category-sitemapindex-JP-ja.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/jp/ja/product-range/google-range-sitemapindex-JP-ja.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/jp/ja/product-subcategory/google-subcategory-sitemapindex-JP-ja.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/jp/ja/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kz/ru/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kz/ru/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kz/ru/product/google-product-sitemapindex-KZ-ru.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kz/ru/product-category/google-category-sitemapindex-KZ-ru.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kz/ru/product-subcategory/google-subcategory-sitemapindex-KZ-ru.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kz/ru/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kr/ko/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kr/ko/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kr/ko/product/google-product-sitemapindex-KR-ko.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kr/ko/product-category/google-category-sitemapindex-KR-ko.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kr/ko/product-range/google-range-sitemapindex-KR-ko.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kr/ko/product-subcategory/google-subcategory-sitemapindex-KR-ko.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kr/ko/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/kz/ru/product-range/google-range-sitemapindex-KZ-ru.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lt/lt/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lt/lt/product/google-product-sitemapindex-LT-lt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lt/lt/product-category/google-category-sitemapindex-LT-lt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lt/lt/product-range/google-range-sitemapindex-LT-lt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lt/lt/product-subcategory/google-subcategory-sitemapindex-LT-lt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lt/lt/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lv/lv/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lv/lv/product/google-product-sitemapindex-LV-lv.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lv/lv/product-category/google-category-sitemapindex-LV-lv.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lv/lv/product-range/google-range-sitemapindex-LV-lv.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lv/lv/product-subcategory/google-subcategory-sitemapindex-LV-lv.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/lv/lv/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mx/es/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mx/es/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mx/es/product/google-product-sitemapindex-MX-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mx/es/product-category/google-category-sitemapindex-MX-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mx/es/product-range/google-range-sitemapindex-MX-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mx/es/product-subcategory/google-subcategory-sitemapindex-MX-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mx/es/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/my/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/my/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/my/en/product/google-product-sitemapindex-MY-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/my/en/product-category/google-category-sitemapindex-MY-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/my/en/product-range/google-range-sitemapindex-MY-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/my/en/product-subcategory/google-subcategory-sitemapindex-MY-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/my/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ng/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ng/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ng/en/product/google-product-sitemapindex-NG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ng/en/product-category/google-category-sitemapindex-NG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ng/en/product-range/google-range-sitemapindex-NG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ng/en/product-subcategory/google-subcategory-sitemapindex-NG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ng/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/nl/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/nl/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/nl/product/google-product-sitemapindex-NL-nl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/nl/product-category/google-category-sitemapindex-NL-nl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/nl/product-range/google-range-sitemapindex-NL-nl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/nl/product-subcategory/google-subcategory-sitemapindex-NL-nl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/nl/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/no/no/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/no/no/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/no/no/product/google-product-sitemapindex-NO-no.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/no/no/product-category/google-category-sitemapindex-NO-no.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/no/no/product-range/google-range-sitemapindex-NO-no.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/no/no/product-subcategory/google-subcategory-sitemapindex-NO-no.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/no/no/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nz/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nz/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nz/en/product/google-product-sitemapindex-NZ-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nz/en/product-category/google-category-sitemapindex-NZ-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nz/en/product-range/google-range-sitemapindex-NZ-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nz/en/product-subcategory/google-subcategory-sitemapindex-NZ-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nz/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pe/es/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pe/es/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pe/es/product/google-product-sitemapindex-PE-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pe/es/product-category/google-category-sitemapindex-PE-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pe/es/product-range/google-range-sitemapindex-PE-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pe/es/product-subcategory/google-subcategory-sitemapindex-PE-es.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pe/es/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ph/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ph/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ph/en/product/google-product-sitemapindex-PH-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ph/en/product-category/google-category-sitemapindex-PH-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ph/en/product-range/google-range-sitemapindex-PH-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ph/en/product-subcategory/google-subcategory-sitemapindex-PH-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ph/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pl/pl/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pl/pl/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pl/pl/product/google-product-sitemapindex-PL-pl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pl/pl/product-category/google-category-sitemapindex-PL-pl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pl/pl/product-range/google-range-sitemapindex-PL-pl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pl/pl/product-subcategory/google-subcategory-sitemapindex-PL-pl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pl/pl/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pt/pt/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pt/pt/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pt/pt/product/google-product-sitemapindex-PT-pt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pt/pt/product-category/google-category-sitemapindex-PT-pt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pt/pt/product-range/google-range-sitemapindex-PT-pt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pt/pt/product-subcategory/google-subcategory-sitemapindex-PT-pt.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/pt/pt/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ro/ro/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ro/ro/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ro/ro/product/google-product-sitemapindex-RO-ro.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ro/ro/product-category/google-category-sitemapindex-RO-ro.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ro/ro/product-range/google-range-sitemapindex-RO-ro.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ro/ro/product-subcategory/google-subcategory-sitemapindex-RO-ro.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ro/ro/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/rs/sr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/rs/sr/product/google-product-sitemapindex-RS-sr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/rs/sr/product-category/google-category-sitemapindex-RS-sr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/rs/sr/product-range/google-range-sitemapindex-RS-sr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/rs/sr/product-subcategory/google-subcategory-sitemapindex-RS-sr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/rs/sr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/rs/sr/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sa/ar/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sa/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sa/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sa/en/product/google-product-sitemapindex-SA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sa/en/product-category/google-category-sitemapindex-SA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sa/en/product-range/google-range-sitemapindex-SA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sa/en/product-subcategory/google-subcategory-sitemapindex-SA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sa/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/se/sv/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/se/sv/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/se/sv/product/google-product-sitemapindex-SE-sv.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/se/sv/product-category/google-category-sitemapindex-SE-sv.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/se/sv/product-range/google-range-sitemapindex-SE-sv.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/se/sv/product-subcategory/google-subcategory-sitemapindex-SE-sv.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/se/sv/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sg/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sg/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sg/en/product/google-product-sitemapindex-SG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sg/en/product-category/google-category-sitemapindex-SG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sg/en/product-range/google-range-sitemapindex-SG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sg/en/product-subcategory/google-subcategory-sitemapindex-SG-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sg/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/si/sl/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/si/sl/product/google-product-sitemapindex-SI-sl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/si/sl/product-category/google-category-sitemapindex-SI-sl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/si/sl/product-range/google-range-sitemapindex-SI-sl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/si/sl/product-subcategory/google-subcategory-sitemapindex-SI-sl.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/si/sl/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sk/sk/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sk/sk/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sk/sk/product/google-product-sitemapindex-SK-sk.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sk/sk/product-category/google-category-sitemapindex-SK-sk.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sk/sk/product-range/google-range-sitemapindex-SK-sk.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sk/sk/product-subcategory/google-subcategory-sitemapindex-SK-sk.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/sk/sk/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/en/product/google-product-sitemapindex-TH-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/en/product-category/google-category-sitemapindex-TH-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/en/product-range/google-range-sitemapindex-TH-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/en/product-subcategory/google-subcategory-sitemapindex-TH-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/th/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/th/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/th/product/google-product-sitemapindex-TH-th.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/th/product-category/google-category-sitemapindex-TH-th.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/th/product-range/google-range-sitemapindex-TH-th.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/th/product-subcategory/google-subcategory-sitemapindex-TH-th.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/th/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tr/tr/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tr/tr/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tr/tr/product/google-product-sitemapindex-TR-tr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tr/tr/product-category/google-category-sitemapindex-TR-tr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tr/tr/product-range/google-range-sitemapindex-TR-tr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tr/tr/product-subcategory/google-subcategory-sitemapindex-TR-tr.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tr/tr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tw/zh/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tw/zh/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tw/zh/product/google-product-sitemapindex-TW-zh.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tw/zh/product-category/google-category-sitemapindex-TW-zh.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tw/zh/product-range/google-range-sitemapindex-TW-zh.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tw/zh/product-subcategory/google-subcategory-sitemapindex-TW-zh.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/tw/zh/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ua/uk/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ua/uk/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ua/uk/product/google-product-sitemapindex-UA-uk.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ua/uk/product-category/google-category-sitemapindex-UA-uk.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ua/uk/product-range/google-range-sitemapindex-UA-uk.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ua/uk/product-subcategory/google-subcategory-sitemapindex-UA-uk.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ua/uk/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/uk/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/uk/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/uk/en/product/google-product-sitemapindex-UK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/uk/en/product-category/google-category-sitemapindex-UK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/uk/en/product-range/google-range-sitemapindex-UK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/uk/en/product-subcategory/google-subcategory-sitemapindex-UK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/uk/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/product/google-product-sitemapindex-US-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/product-category/google-category-sitemapindex-US-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/product-range/google-range-sitemapindex-US-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/product-subcategory/google-subcategory-sitemapindex-US-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/home/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/en/product/google-product-sitemapindex-VN-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/en/product-category/google-category-sitemapindex-VN-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/en/product-range/google-range-sitemapindex-VN-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/en/product-subcategory/google-subcategory-sitemapindex-VN-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/vi/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/vi/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/vi/product/google-product-sitemapindex-VN-vi.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/vi/product-category/google-category-sitemapindex-VN-vi.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/vi/product-range/google-range-sitemapindex-VN-vi.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/vi/product-subcategory/google-subcategory-sitemapindex-VN-vi.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/vi/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ww/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ww/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ww/fr/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/za/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/za/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/za/en/product/google-product-sitemapindex-ZA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/za/en/product-category/google-category-sitemapindex-ZA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/za/en/product-range/google-range-sitemapindex-ZA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/za/en/product-subcategory/google-subcategory-sitemapindex-ZA-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/za/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mk/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mk/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mk/en/product/google-product-sitemapindex-MK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mk/en/product-category/google-category-sitemapindex-MK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mk/en/product-range/google-range-sitemapindex-MK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mk/en/product-subcategory/google-subcategory-sitemapindex-MK-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/mk/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/en/product/google-product-sitemapindex-BE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/en/product-category/google-category-sitemapindex-BE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/en/product-range/google-range-sitemapindex-BE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/en/product-subcategory/google-subcategory-sitemapindex-BE-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/en/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/en/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/en/product/google-product-sitemapindex-NL-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/en/product-category/google-category-sitemapindex-NL-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/en/product-range/google-range-sitemapindex-NL-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/en/product-subcategory/google-subcategory-sitemapindex-NL-en.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/en/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.schneider-electric.cn/zh/download/sitemapindex/	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.schneider-electric.cn/zh/faqs/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.schneider-electric.cn/zh/product/google-product-sitemapindex-CN-zh.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.schneider-electric.cn/zh/product-category/google-category-sitemapindex-CN-zh.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.schneider-electric.cn/zh/product-range/google-range-sitemapindex-CN-zh.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.schneider-electric.cn/zh/product-subcategory/google-subcategory-sitemapindex-CN-zh.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.schneider-electric.cn/zh/sitemap-cms.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/dk/da/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/de/de/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/au/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/eg/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/id/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/in/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/uk/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/us/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/en/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/es/es/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/fr/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ca/fr/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/fr/fr/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/it/it/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/be/nl/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/nl/nl/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/br/pt/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/se/sv/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/th/th/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/vn/vi/mobile-apps/sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Schneider Electric	https://www.se.com/ae/en/download/sitemap/sitemap_AE_3/	200	Document is empty, line 1, column 1 (<string>, line 1)	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain
+Seeed SenseCAP	https://www.sensecapmx.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Sensirion China	https://sensirion.com.cn/sitemap.xml		HTTPSConnectionPool(host='sensirion.com.cn', port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)')))	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zd.xml	200	EntityRef: expecting ';', line 1, column 207 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz.xml	200	EntityRef: expecting ';', line 1, column 207 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-2.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-3.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-4.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-5.xml	200	EntityRef: expecting ';', line 1, column 199 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-6.xml	200	EntityRef: expecting ';', line 1, column 202 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-7.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-8.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-9.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-10.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-11.xml	200	EntityRef: expecting ';', line 1, column 220 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-12.xml	200	EntityRef: expecting ';', line 1, column 198 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-13.xml	200	EntityRef: expecting ';', line 1, column 199 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-14.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-15.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-16.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-17.xml	200	EntityRef: expecting ';', line 1, column 210 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-18.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-19.xml		[Errno 28] No space left on device	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-20.xml		[Errno 28] No space left on device	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-21.xml		[Errno 28] No space left on device	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-22.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-23.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-24.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-25.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-26.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-27.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-28.xml	200	EntityRef: expecting ';', line 1, column 205 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-29.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-30.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-31.xml	200	EntityRef: expecting ';', line 1, column 202 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-32.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-33.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zz-34.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww.xml	200	EntityRef: expecting ';', line 1, column 212 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-2.xml	200	EntityRef: expecting ';', line 1, column 206 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-3.xml	200	EntityRef: expecting ';', line 1, column 207 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-4.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-5.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-6.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-7.xml	200	EntityRef: expecting ';', line 1, column 214 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-8.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-9.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-10.xml	200	EntityRef: expecting ';', line 1, column 208 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-11.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-12.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-13.xml	200	EntityRef: expecting ';', line 1, column 202 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-14.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-15.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-16.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-17.xml	200	EntityRef: expecting ';', line 1, column 211 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-18.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-19.xml	200	EntityRef: expecting ';', line 1, column 199 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-20.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-21.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-22.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-23.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-24.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-25.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-26.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-27.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-28.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-29.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-30.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-31.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-32.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-33.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-34.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-35.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-36.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-ww-37.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zc.xml	200	EntityRef: expecting ';', line 1, column 205 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-2.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-3.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-4.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-5.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-6.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-7.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-8.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-9.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-10.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-11.xml	200	EntityRef: expecting ';', line 1, column 214 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-12.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-13.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-14.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-15.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-16.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-17.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-18.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-19.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-20.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-21.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-22.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-23.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-24.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-25.xml	200	EntityRef: expecting ';', line 1, column 199 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-26.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-27.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-28.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-29.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-30.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-31.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-32.xml	200	EntityRef: expecting ';', line 1, column 202 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-33.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-34.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-35.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-36.xml	200	EntityRef: expecting ';', line 1, column 203 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-37.xml	200	EntityRef: expecting ';', line 1, column 204 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-38.xml	200	EntityRef: expecting ';', line 1, column 209 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-39.xml	200	EntityRef: expecting ';', line 1, column 203 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-hk-40.xml	200	EntityRef: expecting ';', line 1, column 200 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zu.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zu-2.xml	200	EntityRef: expecting ';', line 1, column 201 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siemens Industry	https://mall.industry.siemens.com/sitemap-zu-3.xml	200	EntityRef: expecting ';', line 1, column 206 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Siglent	/sitemap_index.xml		invalid URL	Partial: Sitemap errors or no product URLs; see failures
+Silicon Labs	https://www.silabs.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Smart Citizen	https://smartcitizen.me/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+SolidRun	https://www.solid-run.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+SourceForge	https://sourceforge.net/articles/sitemap_index.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: embedded-systems category only; not all SourceForge projects
+SourceForge	https://sourceforge.net/freeware_sitemap.xml	未请求	额外语言/地区 Sitemap 根入口未遍历；已记录待补采	Partial: embedded-systems category only; not all SourceForge projects
+Spark Robotics	https://www.revrobotics.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+STMicroelectronics	https://www.st.com/sitemap.xml	567	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Terasic	https://www.terasic.com.tw/sitemap.xml		HTTPSConnectionPool(host='www.terasic.com.tw', port=443): Max retries exceeded with url: /sitemap.xml (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))	Partial: Sitemap errors or no product URLs; see failures
+Toradex	https://www.toradex.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Unexpected Maker	https://unexpectedmaker.com/sitemap.xml	200	Specification mandates value for attribute crossorigin, line 31, column 69 (<string>, line 31)	Partial: Sitemap errors or no product URLs; see failures
+Unitree	https://shop.unitree.com/apps/geo/llms.txt	200	Start tag expected, '<' not found, line 2, column 1 (<string>, line 2)	Partial: Sitemap errors or no product URLs; see failures
+VESC	https://vesc-project.com/sitemap.xml	404	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+VESC Trampa	https://trampaboards.com/sitemap.xml	200	StartTag: invalid element name, line 1, column 2 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Victron Energy	/sitemap.xml		invalid URL	Partial: Sitemap errors or no product URLs; see failures
+WAGO	https://www.wago.com/sitemap.xml	200	Specification mandates value for attribute crossorigin, line 1, column 1912 (<string>, line 1)	Partial: Sitemap errors or no product URLs; see failures
+Watterott	https://shop.watterott.com/export/sitemap_0.xml.gz		robots.txt disallow	Partial: Sitemap errors or no product URLs; see failures
+Waveshare	https://www.waveshare.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+Waveshare UK	https://www.waveshare.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures
+WeAct Studio	https://weactstudio.com/sitemap.xml		('Connection aborted.', ConnectionResetError(10054, '远程主机强迫关闭了一个现有的连接。', None, 10054, None))	Partial: Sitemap errors or no product URLs; see failures
+Weidmuller	https://www.weidmueller.com/sitemap.xml	403	HTTP error	Partial: Sitemap errors or no product URLs; see failures

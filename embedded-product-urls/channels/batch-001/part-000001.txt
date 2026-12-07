@@ -1,0 +1,214 @@
+# 渠道采集 | UTF-8 | TAB-separated fields; escaped \n \r \t \\ remain inside each record
+渠道来源	渠道入口	采集方法	采集主URL数（渠道内）	官方/索引总数	公布分页数	已读目录页数	发现Sitemap数	成功Sitemap数	Sitemap详情条目数	完整性情况	失败入口数	后续补采方式	原始状态	robots公布Sitemap数	未遍历附加地区入口数
+Beckhoff	https://www.beckhoff.com	Sitemap / child Sitemap	379934				46	46	550323	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Phoenix Contact	https://www.phoenixcontact.com	Streaming recovery of all already fetched product Sitemaps; group regional URLs by explicit publisher product identifier	180933					241		部分：存在失败或覆盖范围限制	0	后续增量复采；公开目录不保证收录停产/未索引产品	Partial: cached public product Sitemaps exhausted; full global index not proved	0	0
+Texas Instruments	https://www.ti.com	Sitemap / child Sitemap	152976				55	55	157661	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Schneider Electric	https://www.se.com	Sitemap / child Sitemap	65317				21	20	81279	部分：存在失败或覆盖范围限制	1	重试失败入口并对照官方分页/总数	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain	526	521
+Analog Devices	https://www.analog.com	Sitemap / child Sitemap	55470				10	10	105094	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Infineon	https://www.infineon.com	Sitemap / child Sitemap	44694				9	9	46392	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	3	0
+OSHWHub	https://oshwhub.com	Sitemap / child Sitemap	42518				6	6	42518	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Pimoroni	https://shop.pimoroni.com	Sitemap / child Sitemap	25802				28	28	25803	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Tindie	https://www.tindie.com	Sitemap / child Sitemap	21258				1	1	25160	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+Advantech	https://www.advantech.com	Sitemap / child Sitemap	20948				35	35	28276	部分：存在失败或覆盖范围限制	0	后续增量复采；公开目录不保证收录停产/未索引产品	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain	23	18
+B&R Automation	https://www.br-automation.com	Sitemap / child Sitemap	14342				561	560	64359	部分：存在失败或覆盖范围限制	1	重试失败入口并对照官方分页/总数	Partial: Sitemap errors or no product URLs; see failures	1	0
+OpenIPC	https://openipc.org	Sitemap / child Sitemap	11337				2	2	12021	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	2	0
+PiHut	https://thepihut.com	Sitemap / child Sitemap	11219				13	13	11220	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Switch Science	https://www.switch-science.com	Sitemap / child Sitemap	10459				12	12	10460	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Adafruit	https://www.adafruit.com	Sitemap / child Sitemap	5679				1	1	6412	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+SparkFun	https://www.sparkfun.com	Sitemap / child Sitemap	5364				1	1	5745	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Moxa	https://www.moxa.com	Sitemap / child Sitemap	4396				1	1	5594	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Prusa	https://www.prusa3d.com	Sitemap / child Sitemap	3673				20	20	13178	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	2	0
+OSHWA	https://certification.oshwa.org	Official full HTML list + Sitemap; API returned 401 (token required)	3519	3510			1	1	3535	已核验：公开完整列表与 Sitemap 交叉核对	0	后续增量复采；公开目录不保证收录停产/未索引产品	Public full list and certification Sitemap cross-checked; API not used	1	0
+Seeed Studio	https://www.seeedstudio.com	Sitemap / child Sitemap	3149				1	1	4011	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+SICK	https://www.sick.com	Streaming recovery of all already fetched product Sitemaps; group regional URLs by explicit publisher product identifier	3030					238		部分：存在失败或覆盖范围限制	0	后续增量复采；公开目录不保证收录停产/未索引产品	Partial: cached public product Sitemaps exhausted; full global index not proved	0	0
+Pololu	https://www.pololu.com/	Public catalog HTML; follow in-scope category/pagination links	2970			337	1	0	0	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Catalog traversal exhausted; independent website total unknown	0	0
+SB Components	https://shop.sb-components.co.uk	Sitemap / child Sitemap	2858				4	4	2859	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+DFRobot	https://www.dfrobot.com	Sitemap / child Sitemap	2698				1	1	2845	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+PX4	https://docs.px4.io	Sitemap / child Sitemap	1904				7	7	11709	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+AndyMark	https://www.andymark.com	Sitemap / child Sitemap	1829				5	5	1830	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+Lectronz	https://lectronz.com/products	Public all-products catalog; follow every pagination link	1752		88	89				已核验：目录公布分页已遍历	0	后续增量复采；公开目录不保证收录停产/未索引产品	All advertised catalog pages exhausted	0	0
+Zephyr	https://docs.zephyrproject.org	Sitemap / child Sitemap	1585				1	1	7801	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	3	0
+LILYGO	https://lilygo.cc	Sitemap / child Sitemap	1546				8	8	1547	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Elecrow	https://www.elecrow.com	Sitemap / child Sitemap	1409				1	1	3751	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Trenz Electronic	https://www.trenz-electronic.de	Sitemap / child Sitemap	1279				6	6	2532	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	3	0
+Digi International	https://www.digi.com	Sitemap / child Sitemap	1188				3	3	5879	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Hilscher	https://www.hilscher.com	Sitemap / child Sitemap	1158				11	11	8288	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Elektor	https://www.elektor.com	Sitemap / child Sitemap	1071				3	3	1072	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Sensirion	https://sensirion.com	Sitemap / child Sitemap	999				1	1	3292	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Sensirion Store	https://sensirion.com	Sitemap / child Sitemap	999				1	1	3292	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Olimex	https://www.olimex.com/Products/	Public catalog HTML; follow in-scope category/pagination links	982			107	1	0	0	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Catalog traversal exhausted; independent website total unknown	0	0
+HardwareX	https://api.crossref.org/journals/2468-0672/works?rows=1000&cursor=*	Crossref official public API; journal ISSN cursor pagination	848	848			1	0	0	已核验：Crossref 官方总数一致	0	后续增量复采；公开目录不保证收录停产/未索引产品	Crossref total-results matched	0	0
+Soldered	https://soldered.com	Sitemap / child Sitemap	782				4	4	783	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Yahboom	https://category.yahboom.net	Sitemap / child Sitemap	719				4	4	720	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+M5Stack	https://shop.m5stack.com	Sitemap / child Sitemap	691				2	2	692	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Seeed Japan	https://jp.seeedstudio.com	Sitemap / child Sitemap	668				1	1	1150	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+SourceForge	https://sourceforge.net/directory/embedded-systems/	Public catalog HTML; follow in-scope category/pagination links	564			23	0	0	0	部分：存在失败或覆盖范围限制	0	后续增量复采；公开目录不保证收录停产/未索引产品	Partial: embedded-systems category only; not all SourceForge projects	7	2
+SEGGER	https://www.segger.com	Sitemap / child Sitemap	492				3	3	1291	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Lantronix	https://www.lantronix.com	Sitemap / child Sitemap	484				34	34	7772	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+SunFounder	https://www.sunfounder.com	Sitemap / child Sitemap	427				2	2	428	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Digilent	https://digilent.com	Sitemap / child Sitemap	425				8	5	438	部分：存在失败或覆盖范围限制	3	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	4	0
+ROBOTIS US	https://robotis.us	Sitemap / child Sitemap	388				2	2	389	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+TQ Systems	https://www.tq-group.com	Sitemap / child Sitemap	386				5	5	1841	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	2	0
+FriendlyELEC	https://www.friendlyelec.com/index.php?route=product/category&path=69	Public catalog HTML; follow in-scope category/pagination links	354			53	1	0	0	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Catalog traversal exhausted; independent website total unknown	0	0
+ModalAI	https://www.modalai.com	Sitemap / child Sitemap	344				6	6	345	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+LulzBot	https://lulzbot.com	Sitemap / child Sitemap	322				1	1	1192	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+Arduino	https://store.arduino.cc	Sitemap / child Sitemap	297				2	2	298	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Hardkernel	https://www.hardkernel.com	Sitemap / child Sitemap	267				2	2	267	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+WCH	https://www.wch.cn/products/productsCenter	Official public catalog API; enumerate secondMenu categories, parse nested productTables JSON URLs	231				1	0	0	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Public API categories exhausted; product URLs directly supplied in table data	0	0
+Blue Robotics	https://bluerobotics.com	Sitemap / child Sitemap	208				15	15	766	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+ArduPilot	https://ardupilot.org/copter/docs/common-autopilots.html	Public catalog HTML; follow in-scope category/pagination links	196			1	1	1	11	部分：存在失败或覆盖范围限制	0	后续增量复采；公开目录不保证收录停产/未索引产品	Partial: linked autopilot catalog candidates; full peripherals ecosystem not enumerated	0	0
+Numato	https://numato.com	Sitemap / child Sitemap	195				2	2	239	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+PINE64 Store	https://pine64.com	Sitemap / child Sitemap	194				4	4	286	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+CERN OHWR	https://ohwr.org/index.json	Official website full public search index JSON; discovered in /js/search.js	191	191			1	0	0	已核验：公开完整索引记录数一致	0	后续增量复采；公开目录不保证收录停产/未索引产品	All records in official search index collected	0	0
+PEAK System	https://www.peak-system.com	Sitemap / child Sitemap	182				18	18	1482	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	3	0
+Flipsky	https://flipsky.net	Sitemap / child Sitemap	181				2	2	182	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Holybro	https://holybro.com	Sitemap / child Sitemap	177				2	2	178	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Forlinx	https://www.forlinx.net	Sitemap / child Sitemap	176				1	1	1698	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Hackaday.io	https://hackaday.io/projects	Public project catalog pagination; API key required	161			10	1	0	0	部分：存在失败或覆盖范围限制	0	需要官方 API 令牌后继续分页	Partial: recent-project public pagination exhausted; full API requires key	0	0
+TinyCircuits	https://tinycircuits.com	Sitemap / child Sitemap	161				2	2	162	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Radxa	https://radxa.com	Sitemap / child Sitemap	155				1	1	207	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+E3D	https://e3d-online.com	Sitemap / child Sitemap	149				2	2	150	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+PHYTEC EU	https://www.phytec.de	Sitemap / child Sitemap	147				2	2	395	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Revolution Pi	https://revolutionpi.com	Sitemap / child Sitemap	131				7	6	249	部分：存在失败或覆盖范围限制	1	重试失败入口并对照官方分页/总数	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain	6	1
+Open Know-How	https://search.openknowhow.org/_next/static/chunks/pages/index-b0de117381246195.js	Official deployed static search dataset JSON, parsed without executing JavaScript	128	128		1	1	0	0	已核验：当前部署的搜索数据集已读完	0	后续增量复采；公开目录不保证收录停产/未索引产品	Deployed search dataset exhausted; wider manifest universe unknown	0	0
+GroupGets	https://groupgets.com	Sitemap / child Sitemap	123				2	2	124	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+OpenBCI	https://shop.openbci.com	Sitemap / child Sitemap	115				3	3	116	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+GitLab	https://gitlab.com/explore/projects/topics/hardware	Public catalog HTML; follow in-scope category/pagination links	109			7	0	0	0	部分：存在失败或覆盖范围限制	0	后续增量复采；公开目录不保证收录停产/未索引产品	Partial: hardware topic pages only; not all GitLab projects	0	0
+Freetronics	https://www.freetronics.com.au	Sitemap / child Sitemap	91				4	3	383	部分：存在失败或覆盖范围限制	1	重试失败入口并对照官方分页/总数	Partial: Sitemap errors or no product URLs; see failures	2	0
+Bitcraze	https://store.bitcraze.io	Sitemap / child Sitemap	84				2	2	85	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+KittenBot	https://www.kittenbot.cc	Sitemap / child Sitemap	80				2	2	81	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+SparkLogic	https://www.industrialshields.com	Sitemap / child Sitemap	80				1	1	1762	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Gateworks	https://www.gateworks.com/products/	Public catalog HTML; follow in-scope category/pagination links	79			1	2	2	111	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Catalog traversal exhausted; independent website total unknown	1	0
+Particle	https://store.particle.io	Sitemap / child Sitemap	79				2	2	80	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Klipper	https://www.klipper3d.org/Bootloaders.html	Public catalog HTML; follow in-scope category/pagination links	72			1	1	0	0	部分：存在失败或覆盖范围限制	0	后续增量复采；公开目录不保证收录停产/未索引产品	Partial: bootloader documentation linked candidates only; full ecosystem not enumerated	0	0
+Open Ephys	https://open-ephys.org	Sitemap / child Sitemap	71				1	1	265	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+OpenMV	https://openmv.io	Sitemap / child Sitemap	68				2	2	69	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Rigol	https://www.rigolna.com	Sitemap / child Sitemap	68				1	1	112	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Journal of Open Hardware	https://api.crossref.org/journals/2514-1708/works?rows=1000&cursor=*	Crossref official public API; journal ISSN cursor pagination	60	60			1	0	0	已核验：Crossref 官方总数一致	0	后续增量复采；公开目录不保证收录停产/未索引产品	Crossref total-results matched	0	0
+Moteus	https://mjbots.com	Sitemap / child Sitemap	58				2	2	59	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+PHYTEC	https://www.phytec.com	Sitemap / child Sitemap	58				2	2	59	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+ODrive Store	https://shop.odriverobotics.com	Sitemap / child Sitemap	53				2	2	54	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Open Source Ecology	https://www.opensourceecology.org	Sitemap / child Sitemap	50				3	3	135	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+1BitSquared	https://1bitsquared.com	Sitemap / child Sitemap	46				2	2	47	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Red Pitaya	https://redpitaya.com	Sitemap / child Sitemap	45				3	3	46	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+PINE64	https://pine64.org	Sitemap / child Sitemap	44				1	1	929	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+PINE64 EU	https://pine64eu.com	Sitemap / child Sitemap	44				5	4	62	部分：存在失败或覆盖范围限制	1	重试失败入口并对照官方分页/总数	Partial: Sitemap errors or no product URLs; see failures	2	0
+BeagleBoard	https://www.beagleboard.org	Sitemap / child Sitemap	40				4	4	957	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Backyard Brains	https://backyardbrains.com	Sitemap / child Sitemap	39				1	1	119	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Saleae	https://www.saleae.com	Sitemap / child Sitemap	36				2	2	427	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Unitree	https://shop.unitree.com	Sitemap / child Sitemap	34				2	1	57	部分：存在失败或覆盖范围限制	1	重试失败入口并对照官方分页/总数	Partial: Sitemap errors or no product URLs; see failures	2	0
+Espressif	https://www.espressif.com	Sitemap / child Sitemap	32				1	1	527	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+OpenEVSE	https://store.openevse.com	Sitemap / child Sitemap	30				2	2	31	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+WCH English	https://www.wch-ic.com	Sitemap / child Sitemap	29				1	1	311	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+Auterion	https://auterion.com	Sitemap / child Sitemap	27				4	4	899	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+MYIR	https://www.myirtech.com	Sitemap / child Sitemap	25				1	1	443	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+AgileX	https://global.agilex.ai	Sitemap / child Sitemap	24				2	2	25	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Core Electronics	https://core-electronics.com.au	Sitemap / child Sitemap	20				6	6	33002	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Bela	https://shop.bela.io	Sitemap / child Sitemap	19				2	2	20	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Controllino	https://www.controllino.com	Sitemap / child Sitemap	18				2	2	18	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+OSMC	https://www.robotpower.com	Sitemap / child Sitemap	18				1	1	69	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+DreamSourceLab	https://www.dreamsourcelab.com	Sitemap / child Sitemap	16				5	5	24	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Ouster	https://ouster.com	Sitemap / child Sitemap	15				1	1	274	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+SimpleFOC	https://simplefoc.com/	Public catalog HTML; follow in-scope category/pagination links	15			1	1	0	0	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Catalog traversal exhausted; independent website total unknown	0	0
+Arduino Pro	https://www.arduino.cc	Sitemap / child Sitemap	14				6	6	319	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	4	0
+Libre Computer	https://libre.computer	Sitemap / child Sitemap	13				1	1	85	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Libre Solar	https://libre.solar/hardware/	Public catalog HTML; follow in-scope category/pagination links	13			1	1	0	0	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Catalog traversal exhausted; independent website total unknown	0	0
+Flipper Zero	https://shop.flipperzero.one	Sitemap / child Sitemap	10				2	2	11	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Milk-V	https://milkv.io	Sitemap / child Sitemap	10				1	1	229	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+TinyFPGA	https://tinyfpga.com/	Public catalog HTML; follow in-scope category/pagination links	10			1	1	0	0	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Catalog traversal exhausted; independent website total unknown	0	0
+Voron	https://vorondesign.com/	Public catalog HTML; follow in-scope category/pagination links	10			1	1	0	0	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Catalog traversal exhausted; independent website total unknown	0	0
+Safecast	https://safecast.org	Sitemap / child Sitemap	9				2	2	9	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+SiFive	https://www.sifive.com	Sitemap / child Sitemap	7				1	1	390	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Great Scott Gadgets	https://greatscottgadgets.com	Sitemap / child Sitemap	6				1	1	250	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+Alchitry	https://alchitry.com	Sitemap / child Sitemap	5				1	1	139	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+Lime Microsystems	https://limemicro.com	Sitemap / child Sitemap	3				2	2	367	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+OpenFlexure	https://openflexure.org	Sitemap / child Sitemap	3				1	1	31	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	0	0
+Sipeed	https://sipeed.com	Sitemap / child Sitemap	3				1	1	9	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+WIZnet	https://wiznet.io	Sitemap / child Sitemap	3				1	1	20	公开目录已遍历；未证明全站历史产品完整	0	后续增量复采；公开目录不保证收录停产/未索引产品	Selected public Sitemaps exhausted; website-wide total unknown	1	0
+ANAVI	https://anavi.technology	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Ai-Thinker	https://www.ai-thinker.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Akizuki Japan	https://akizukidenshi.com	Sitemap / child Sitemap	0				7	7	15074	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Banana Pi	https://www.banana-pi.org	Sitemap / child Sitemap	0				12	12	711	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Botland	https://botland.com.pl	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+Bouffalo Lab	https://www.bouffalolab.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+CUAV	https://www.cuav.net	Sitemap / child Sitemap	0				2	2	11	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Clearpath Robotics	https://clearpathrobotics.com	Sitemap / child Sitemap	0				3	3	193	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+CompuLab	https://www.compulab.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Crowd Supply	https://www.crowdsupply.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+CubePilot	https://www.cubepilot.org	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+EmonPi	https://docs.openenergymonitor.org	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Experimental Pi	https://www.experimentalpi.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Field Ready	https://field-ready-projects.openknowhow.org	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+GitHub	https://api.github.com	Sitemap / child Sitemap	0				0	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Public index investigated; targeted repository/catalog collection required	0	0
+Gitee	https://gitee.com	Sitemap / child Sitemap	0				0	0	0	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Public index investigated; targeted repository/catalog collection required	1	0
+HMS Networks	https://www.hms-networks.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	遵守 robots.txt；需站点允许的官方导出或替代公开渠道	Partial: Sitemap errors or no product URLs; see failures	1	0
+Hackster.io	https://www.hackster.io	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	遵守 robots.txt；需站点允许的官方导出或替代公开渠道	Partial: Sitemap errors or no product URLs; see failures	0	0
+ICP DAS	https://www.icpdas.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+KUNBUS	https://www.kunbus.com	Sitemap / child Sitemap	0				1	1	23	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Khadas	https://www.khadas.com	Sitemap / child Sitemap	0				5	5	269	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Kitronik	https://kitronik.co.uk	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	1	0
+LaskaKit	https://www.laskakit.cz	Sitemap / child Sitemap	0				1	1	4324	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Luckfox	https://www.luckfox.com	Sitemap / child Sitemap	0				1	1	120	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+MCHobby	https://shop.mchobby.be	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+MIKROE	https://www.mikroe.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	1	0
+MakerHero	https://www.makerhero.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+MicroPython Store	https://store.micropython.org	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Microchip	https://www.microchip.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	1	0
+NXP	https://www.nxp.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Neurophotometrics	https://neurophotometrics.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Nordic Semiconductor	https://www.nordicsemi.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+Nuvoton	https://www.nuvoton.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	遵守 robots.txt；需站点允许的官方导出或替代公开渠道	Partial: Sitemap errors or no product URLs; see failures	1	0
+ODrive	https://odriverobotics.com	Sitemap / child Sitemap	0				1	1	29	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+OSH Park	https://oshpark.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+OSHWA API	https://certificationapi.oshwa.org	Official /api/projects request	0				0	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Blocked: API HTTP 401 requires a token; equivalent public list collected under OSHWA	0	0
+Octavo Systems	https://octavosystems.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+Olimex EU	https://www.olimex.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Onion	https://onion.io	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Open Ephys Store	https://open-ephys.org	Sitemap / child Sitemap	0				1	1	265	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Open Source Imaging	https://www.opensourceimaging.org	Sitemap / child Sitemap	0				2	2	111	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Open Source Medical Supplies	https://opensourcemedicalsupplies.org	Sitemap / child Sitemap	0				2	2	79	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+OpenEnergyMonitor	https://shop.openenergymonitor.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+OpenEnergyMonitor Store	https://shop.openenergymonitor.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+OpenHacks Japan	https://www.openhacks.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+OpenInverter	https://openinverter.org	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+OpenTrons Store	https://shop.opentrons.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	遵守 robots.txt；需站点允许的官方导出或替代公开渠道	Partial: Sitemap errors or no product URLs; see failures	0	0
+Opentrons	https://opentrons.com	Sitemap / child Sitemap	0				2	2	172	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Orange Pi	http://www.orangepi.org	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Pi Supply	https://uk.pi-supply.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	遵守 robots.txt；需站点允许的官方导出或替代公开渠道	Partial: Sitemap errors or no product URLs; see failures	0	0
+PiShop South Africa	https://www.pishop.co.za	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Pico Technology	https://www.picotech.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	1	0
+Public Lab	https://store.publiclab.org	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Raspberry Pi	https://www.raspberrypi.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	1	0
+Realtek Ameba	https://www.amebaiot.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Renesas	https://www.renesas.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+RepRap	https://reprap.org	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+RoboCore	https://www.robocore.net	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+RobotShop	https://www.robotshop.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	遵守 robots.txt；需站点允许的官方导出或替代公开渠道	Partial: Sitemap errors or no product URLs; see failures	0	0
+Robotis	https://www.robotis.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Robu India	https://robu.in	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	1	0
+STMicroelectronics	https://www.st.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Seeed SenseCAP	https://www.sensecapmx.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+Sensirion China	https://sensirion.com.cn	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Siemens Industry	https://mall.industry.siemens.com	Sitemap / child Sitemap	0				144	28	263130	未取得产品记录：访问限制/接口需密钥/网络失败	116	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Siglent	https://siglentna.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Silicon Labs	https://www.silabs.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	1	0
+Smart Citizen	https://smartcitizen.me	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Solder Party	https://www.solder.party	Sitemap / child Sitemap	0				1	1	113	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+SolidRun	https://www.solid-run.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+Spark Robotics	https://www.revrobotics.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Terasic	https://www.terasic.com.tw	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Toradex	https://www.toradex.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+Toradex Developer	https://developer.toradex.com	Sitemap / child Sitemap	0				1	1	2185	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Unexpected Maker	https://unexpectedmaker.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+VESC	https://vesc-project.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+VESC Trampa	https://trampaboards.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Variscite	https://www.variscite.com	Sitemap / child Sitemap	0				8	8	650	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+Victron Energy	https://www.victronenergy.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+WAGO	https://www.wago.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Watterott	https://shop.watterott.com	Sitemap / child Sitemap	0				2	1	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	遵守 robots.txt；需站点允许的官方导出或替代公开渠道	Partial: Sitemap errors or no product URLs; see failures	1	0
+Waveshare	https://www.waveshare.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+Waveshare UK	https://www.waveshare.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+WeAct Studio	https://weactstudio.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	0	0
+Weidmuller	https://www.weidmueller.com	Sitemap / child Sitemap	0				1	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	1	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: Sitemap errors or no product URLs; see failures	0	0
+foxBMS	https://foxbms.org	Sitemap / child Sitemap	0				2	2	17	未取得产品记录：现有入口未找到详情 URL	0	继续调查官方产品目录、公开 API、静态索引及合法历史目录	Partial: Sitemap errors or no product URLs; see failures	1	0
+ifm	https://www.ifm.com	Sitemap / child Sitemap	0				5	0	0	未取得产品记录：访问限制/接口需密钥/网络失败	5	取得官方 API 凭据/数据导出或等待访问恢复；不绕过访问控制	Partial: selected public catalog scope; additional advertised regional Sitemap roots remain	57	52
